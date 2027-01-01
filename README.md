@@ -12,10 +12,10 @@ A Fabric mod for Minecraft Java Edition 26.4.1.
 
 ## Build
 
-Install Java 25 and Gradle 9.2.1, then run:
+Install Java 25 and Gradle 9.9.0, then run:
 
 ```sh
-gradle test build
+gradle test build --no-configuration-cache
 ```
 
 The remapped mod JAR is written to `build/libs/`.
