@@ -12,7 +12,7 @@ public final class SeasonCalendar {
     public static final int DEFAULT_DAYS_PER_SEASON = 24;
     public static final int DAYS_PER_YEAR = DEFAULT_DAYS_PER_SEASON * 4;
 
-    private final int daysPerSeason;
+    private int daysPerSeason;
     private long absoluteDay;
 
     public SeasonCalendar() {
