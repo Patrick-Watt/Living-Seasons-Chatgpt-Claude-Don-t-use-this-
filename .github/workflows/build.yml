@@ -28,7 +28,7 @@ jobs:
           gradle-version: '9.9.0'
 
       - name: Run tests and build mod
-        run: gradle build --no-daemon
+        run: gradle build --no-daemon --no-configuration-cache
 
       - name: Upload mod JAR
         uses: actions/upload-artifact@v4
