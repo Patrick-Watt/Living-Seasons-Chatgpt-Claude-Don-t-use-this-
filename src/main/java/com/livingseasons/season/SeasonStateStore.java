@@ -64,7 +64,7 @@ public final class SeasonStateStore {
             long absoluteDay = Long.parseLong(properties.getProperty(KEY_ABSOLUTE_DAY));
             long lastWorldDay = Long.parseLong(properties.getProperty(KEY_LAST_WORLD_DAY));
             return new Snapshot(new SeasonCalendar(days, absoluteDay), lastWorldDay);
-        } catch (NumberFormatException | NullPointerException | IllegalArgumentException exception) {
+        } catch (IllegalArgumentException | NullPointerException exception) {
             throw new IOException("Season state file contains invalid values", exception);
         }
     }
