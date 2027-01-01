@@ -10,7 +10,7 @@ class SeasonClockTest {
         SeasonClock clock = new SeasonClock(new SeasonCalendar(), 100);
         assertEquals(0, clock.observeWorldDay(100));
         assertEquals(1, clock.observeWorldDay(101));
-        assertEquals(1, clock.calendar().dayOfSeason());
+        assertEquals(2, clock.calendar().dayOfSeason());
         assertEquals(0, clock.observeWorldDay(101));
         assertEquals(Season.SPRING, clock.calendar().season());
         assertEquals(2, clock.calendar().dayOfSeason());
@@ -29,7 +29,7 @@ class SeasonClockTest {
         SeasonClock clock = new SeasonClock(new SeasonCalendar(5, 7), 100);
         assertEquals(0, clock.observeWorldDay(90));
         assertEquals(7, clock.calendar().absoluteDay());
-        assertEquals(101, clock.observeWorldDay(101));
+        assertEquals(1, clock.observeWorldDay(101));
         assertEquals(8, clock.calendar().absoluteDay());
     }
 
