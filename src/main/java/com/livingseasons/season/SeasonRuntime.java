@@ -86,6 +86,6 @@ public final class SeasonRuntime {
     }
 
     private static long currentWorldDay(MinecraftServer server) {
-        return Math.max(0L, server.overworld().getDayTime() / 24_000L);
+        return Math.max(0L, server.overworld().getLevelData().getDayTime() / 24_000L);
     }
 }
